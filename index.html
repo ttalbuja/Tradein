@@ -563,25 +563,27 @@ input { font: inherit; color: inherit; }
     return 'phone';
   }
 
-  function deviceSvg(kind) {
+  function deviceSvg(kind, light) {
+    var body = light ? '#EEF2F5' : '#1B1F26';
+    var cam = light ? '#1B1F26' : '#11151A';
     var defs = '<defs><linearGradient id="dv-' + kind + '" x1="0" y1="0" x2="1" y2="1">' +
       '<stop offset="0" stop-color="#63E6C8"/><stop offset="1" stop-color="#1E8672"/></linearGradient></defs>';
     if (kind === 'fold') {
       return '<svg viewBox="0 0 112 104" aria-hidden="true">' + defs +
-        '<rect x="4" y="8" width="50" height="88" rx="7" fill="#1B1F26"/>' +
-        '<rect x="58" y="8" width="50" height="88" rx="7" fill="#1B1F26"/>' +
+        '<rect x="4" y="8" width="50" height="88" rx="7" fill="' + body + '"/>' +
+        '<rect x="58" y="8" width="50" height="88" rx="7" fill="' + body + '"/>' +
         '<rect x="7.5" y="11.5" width="43" height="81" rx="4" fill="url(#dv-fold)"/>' +
         '<rect x="61.5" y="11.5" width="43" height="81" rx="4" fill="url(#dv-fold)"/>' +
         '<rect x="54" y="12" width="4" height="80" rx="2" fill="#0D1115"/>' +
-        '<rect x="88" y="16" width="14" height="4" rx="2" fill="#0D1115" opacity=".55"/>' +
-        '<circle cx="97" cy="24" r="2.2" fill="#0D1115" opacity=".7"/>' +
+        '<rect x="88" y="16" width="14" height="4" rx="2" fill="' + cam + '" opacity=".55"/>' +
+        '<circle cx="97" cy="24" r="2.2" fill="' + cam + '" opacity=".7"/>' +
         '<path d="M14 24 L48 24 L14 58 Z" fill="#FFFFFF" opacity=".14"/>' +
         '</svg>';
     }
     if (kind === 'flip') {
       return '<svg viewBox="0 0 72 104" aria-hidden="true">' + defs +
-        '<rect x="14" y="4" width="44" height="48" rx="9" fill="#1B1F26"/>' +
-        '<rect x="14" y="52" width="44" height="48" rx="9" fill="#1B1F26"/>' +
+        '<rect x="14" y="4" width="44" height="48" rx="9" fill="' + body + '"/>' +
+        '<rect x="14" y="52" width="44" height="48" rx="9" fill="' + body + '"/>' +
         '<rect x="17.5" y="7.5" width="37" height="41" rx="5" fill="url(#dv-flip)"/>' +
         '<rect x="17.5" y="55.5" width="37" height="41" rx="5" fill="url(#dv-flip)"/>' +
         '<rect x="16" y="50" width="40" height="4" rx="2" fill="#0D1115"/>' +
@@ -590,9 +592,9 @@ input { font: inherit; color: inherit; }
         '</svg>';
     }
     return '<svg viewBox="0 0 72 112" aria-hidden="true">' + defs +
-      '<rect x="14" y="2" width="44" height="108" rx="11" fill="#1B1F26"/>' +
+      '<rect x="14" y="2" width="44" height="108" rx="11" fill="' + body + '"/>' +
       '<rect x="17.5" y="5.5" width="37" height="101" rx="8" fill="url(#dv-phone)"/>' +
-      '<rect x="42" y="8" width="10.5" height="14" rx="4" fill="#11151A"/>' +
+      '<rect x="42" y="8" width="10.5" height="14" rx="4" fill="' + cam + '"/>' +
       '<circle cx="45" cy="11.5" r="1.8" fill="#3A4A56"/><circle cx="49.5" cy="11.5" r="1.8" fill="#3A4A56"/><circle cx="47.2" cy="17" r="1.8" fill="#3A4A56"/>' +
       '<rect x="28" y="8" width="11" height="3.4" rx="1.7" fill="#0D1115" opacity=".7"/>' +
       '<path d="M22 24 L44 24 L22 62 Z" fill="#FFFFFF" opacity=".16"/>' +
@@ -706,7 +708,7 @@ input { font: inherit; color: inherit; }
     $('heroName').innerHTML = esc(mo.name) + (v.mem ? ' <span class="mem">' + esc(v.mem) + '</span>' : '');
     $('heroAmount').textContent = fmt(p[0]);
     $('heroSub').textContent = 'D등급 ' + fmt(p[3]) + '원 ~ A등급 ' + fmt(p[0]) + '원';
-    $('heroDevice').innerHTML = deviceSvg(kindOf(mo.name));
+    $('heroDevice').innerHTML = deviceSvg(kindOf(mo.name), true);
 
     var rows = $('gradeRows');
     rows.innerHTML = '';
