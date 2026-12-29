@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>딸부자통신 중고매입표</title>
+<meta name="description" content="삼성·애플·LG 345모델 등급별 중고폰 예상 매입가를 바로 확인해 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="딸부자통신">
+<meta property="og:title" content="딸부자통신 중고매입표">
+<meta property="og:description" content="삼성·애플·LG 345모델 등급별 중고폰 예상 매입가를 바로 확인해 보세요.">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="딸부자통신 중고매입표">
+<meta name="twitter:description" content="삼성·애플·LG 345모델 등급별 중고폰 예상 매입가를 바로 확인해 보세요.">
+<meta name="theme-color" content="#101114">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%F0%9F%93%B1%3C/text%3E%3C/svg%3E">
+<style>
+:root {
+  --ground: #F6F7F9;
+  --card: #FFFFFF;
+  --fill: #F3F4F6;
+  --text: #111214;
+  --quiet: #6B7078;
+  --faint: #9AA0A8;
+  --key: #000000;
+  --on-key: #FFFFFF;
+  --green: #1B6E3A;
+  --shadow: 0 -6px 24px rgb(0 0 0 / .10);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #101114;
+    --card: #1B1D22;
+    --fill: rgb(255 255 255 / .07);
+    --text: #F4F5F7;
+    --quiet: #B6BAC4;
+    --faint: #7E8490;
+    --key: #F4F5F7;
+    --on-key: #111214;
+    --green: #86DBA6;
+    --shadow: 0 -6px 24px rgb(0 0 0 / .45);
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--text);
+  font-family: Pretendard, system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+}
+p { margin: 0; }
+h1, h2, h3 { margin: 0; }
+button {
+  font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0;
+  cursor: pointer; appearance: none; -webkit-appearance: none;
+}
+input { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--key); outline-offset: 2px; }
+::placeholder { color: var(--faint); opacity: 1; }
+.glyph { width: 20px; height: 20px; flex: none; display: inline-block; vertical-align: middle; }
+
+.app { max-width: 680px; margin: 0 auto; padding: 16px 16px calc(112px + env(safe-area-inset-bottom)); }
+.app.is-picker { padding-bottom: calc(40px + env(safe-area-inset-bottom)); }
+
+/* ---------- head ---------- */
+.head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; padding: 4px 2px 0; }
+.head-text { min-width: 0; }
+.head h1 { font-size: 20px; font-weight: 800; line-height: 1.25; letter-spacing: -0.02em; text-wrap: balance; }
+.basis { margin-top: 4px; font-size: 12.5px; color: var(--quiet); }
+.head-actions { display: flex; align-items: center; gap: 4px; flex: none; }
+.btn-soft {
+  min-height: 44px; padding: 0 14px; border-radius: 999px; background: var(--card);
+  font-size: 13.5px; font-weight: 700; white-space: nowrap;
+  transition: transform .12s ease-out;
+}
+.btn-soft:active { transform: scale(.97); }
+.icon-btn {
+  width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%;
+  color: var(--quiet); flex: none;
+  transition: transform .12s ease-out, background-color .15s ease-out;
+}
+.icon-btn:active { transform: scale(.97); background: var(--fill); }
+
+/* ---------- hero ---------- */
+.hero {
+  position: relative; overflow: hidden; margin-top: 14px;
+  border-radius: 20px; padding: 18px 18px 16px;
+  background:
+    radial-gradient(120% 95% at 100% 0%, rgb(98 148 255 / .40) 0%, rgb(98 148 255 / 0) 58%),
+    radial-gradient(95% 85% at 0% 100%, rgb(34 193 164 / .26) 0%, rgb(34 193 164 / 0) 58%),
+    linear-gradient(135deg, #121926 0%, #1E2B44 55%, #0D1118 100%);
+  color: #FFFFFF;
+}
+.hero-top { display: flex; align-items: center; gap: 12px; }
+.hero-device { width: 76px; height: 76px; flex: none; display: block; }
+.hero-id { min-width: 0; }
+.hero-kicker { font-size: 12.5px; font-weight: 500; color: rgb(255 255 255 / .76); }
+.hero-name { margin-top: 2px; font-size: 19px; font-weight: 800; line-height: 1.25; letter-spacing: -0.01em; text-wrap: balance; }
+.hero-name .mem { color: rgb(255 255 255 / .76); font-weight: 700; }
+.hero-range { margin-top: 4px; font-size: 13px; color: rgb(255 255 255 / .76); }
+.hero-fig { margin-top: 14px; }
+.hero-label { font-size: 13px; font-weight: 500; color: rgb(255 255 255 / .76); }
+.hero-amount {
+  margin-top: 2px; font-size: clamp(34px, 10vw, 40px); font-weight: 800;
+  line-height: 1.08; letter-spacing: -0.02em;
+  -webkit-user-select: text; user-select: text; -webkit-touch-callout: default;
+}
+.hero-amount .unit { font-size: .55em; font-weight: 600; margin-left: 3px; color: rgb(255 255 255 / .76); }
+.hero-sub { margin-top: 4px; font-size: 12.5px; color: rgb(255 255 255 / .76); }
+
+/* ---------- cards ---------- */
+.card { background: var(--card); border-radius: 20px; padding: 18px 16px 16px; margin-top: 12px; min-width: 0; }
+.card h2 { font-size: 15px; font-weight: 700; letter-spacing: -0.01em; }
+
+.grade-cap {
+  display: grid; grid-template-columns: 46px minmax(0, 1fr) auto; column-gap: 8px;
+  margin-top: 14px; padding: 0 10px; font-size: 12px; color: var(--quiet);
+}
+.grade-cap span:last-child { text-align: right; }
+.grade-rows { display: grid; gap: 2px; margin-top: 4px; }
+.grade-row {
+  display: grid; grid-template-columns: 46px minmax(0, 1fr) auto; column-gap: 8px;
+  align-items: start; padding: 11px 10px; border-radius: 12px; min-height: 48px;
+}
+.grade-row.is-top { background: var(--fill); }
+.g-name { font-size: 13.5px; font-weight: 700; line-height: 1.5; white-space: nowrap; }
+.g-desc { font-size: 12.5px; color: var(--quiet); line-height: 1.5; }
+.g-price { font-size: 15.5px; font-weight: 700; line-height: 1.35; white-space: nowrap; text-align: right; }
+.g-price .unit { font-size: 11.5px; font-weight: 600; margin-left: 1px; color: var(--quiet); }
+.grade-row.is-top .g-price { font-size: 18px; }
+.grade-row.is-top .g-name { font-size: 14.5px; }
+
+.notice {
+  margin-top: 12px; background: var(--fill); border-radius: 12px; padding: 12px 14px;
+  font-size: 12.5px; line-height: 1.55; color: var(--quiet);
+  display: grid; gap: 4px;
+}
+.notice p:first-child { color: var(--text); font-size: 13px; font-weight: 500; }
+.notice-tag { color: var(--text); font-weight: 600; }
+
+/* ---------- bottom bar ---------- */
+.bottom-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+  background: var(--card); box-shadow: var(--shadow);
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+}
+.bottom-inner { max-width: 680px; margin: 0 auto; display: flex; align-items: stretch; gap: 10px; }
+.bb-more {
+  flex: 0 0 auto; min-height: 52px; padding: 0 18px; border-radius: 12px;
+  background: var(--fill); color: var(--text); font-size: 15px; font-weight: 700; white-space: nowrap;
+  transition: transform .12s ease-out;
+}
+.bb-call {
+  flex: 1; min-width: 0; min-height: 52px; padding: 6px 10px; border-radius: 12px;
+  background: var(--key); color: var(--on-key); text-decoration: none;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.2;
+  transition: transform .12s ease-out;
+}
+.bb-more:active, .bb-call:active { transform: scale(.97); }
+.bb-call-main { font-size: 15.5px; font-weight: 700; }
+.bb-call-sub { margin-top: 2px; font-size: 11.5px; font-weight: 500; opacity: .74; }
+
+/* ---------- picker ---------- */
+.picker-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 2px 2px 0; }
+.picker-head h1 { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+.searchbar {
+  display: flex; align-items: center; gap: 8px; margin-top: 12px;
+  min-height: 48px; padding: 0 6px 0 14px;
+  background: var(--card); border-radius: 14px;
+}
+.searchbar:focus-within { box-shadow: 0 0 0 2px var(--key) inset; }
+.searchbar > .glyph { color: var(--quiet); }
+.searchbar input {
+  flex: 1; min-width: 0; height: 48px; border: 0; background: transparent; font-size: 15px;
+  appearance: none; -webkit-appearance: none;
+}
+.searchbar input:focus-visible { outline: none; }
+.searchbar input::-webkit-search-cancel-button { display: none; }
+.search-clear { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; color: var(--quiet); flex: none; }
+.search-clear:active { transform: scale(.97); }
+
+.search-results { margin-top: 12px; padding: 14px 16px 16px; display: grid; gap: 16px; }
+.res-count { font-size: 12.5px; color: var(--quiet); }
+.res-empty { font-size: 12.5px; color: var(--quiet); line-height: 1.5; }
+.srow { display: grid; gap: 8px; min-width: 0; }
+.srow-info { min-width: 0; }
+.srow-name { font-size: 15px; font-weight: 700; line-height: 1.3; }
+.srow-meta { margin-top: 2px; font-size: 12px; color: var(--quiet); }
+.srow-vars { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.chip {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 0 14px; border-radius: 999px;
+  background: var(--fill); color: var(--text); font-size: 13.5px; font-weight: 600; white-space: nowrap;
+  transition: transform .12s ease-out, background-color .15s ease-out, color .15s ease-out;
+}
+.chip:active { transform: scale(.97); }
+
+.steps { display: grid; gap: 10px; margin-top: 14px; }
+.step-card { background: var(--card); border-radius: 20px; padding: 6px 8px; min-width: 0; }
+.step-head {
+  display: flex; align-items: center; gap: 10px; width: 100%; min-height: 56px;
+  padding: 4px 8px; border-radius: 14px; text-align: left;
+  transition: transform .12s ease-out;
+}
+.step-head:active { transform: scale(.99); }
+.step-num {
+  width: 26px; height: 26px; border-radius: 50%; background: var(--fill); color: var(--quiet);
+  display: grid; place-items: center; font-size: 12.5px; font-weight: 700; flex: none;
+}
+.step-card.is-active .step-num { background: var(--key); color: var(--on-key); }
+.step-title { font-size: 15px; font-weight: 700; flex: none; }
+.step-value {
+  margin-left: auto; min-width: 0; font-size: 14px; font-weight: 600;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.step-head .chev { margin-left: auto; color: var(--quiet); }
+.step-head .step-value + .chev { margin-left: 4px; flex: none; }
+.step-card.is-locked { opacity: .42; }
+.step-card.is-locked .step-head { cursor: default; }
+.step-body { padding: 2px 8px 12px; }
+
+.opt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+.opt-col { display: grid; gap: 8px; }
+.opt {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  min-height: 50px; padding: 10px 12px; border-radius: 12px;
+  background: var(--fill); color: var(--text); font-size: 14.5px; font-weight: 600;
+  text-align: left; line-height: 1.3; min-width: 0;
+  transition: transform .12s ease-out, background-color .15s ease-out, color .15s ease-out;
+}
+.opt:active { transform: scale(.97); }
+.opt[aria-pressed="true"] { background: var(--key); color: var(--on-key); }
+.opt-label { min-width: 0; }
+.opt-note { font-size: 12px; font-weight: 500; color: var(--quiet); white-space: nowrap; flex: none; }
+.opt[aria-pressed="true"] .opt-note { color: var(--on-key); opacity: .8; }
+
+.noscript { margin: 16px 2px 0; font-size: 13px; color: var(--quiet); }
+</style>
+</head>
+<body>
+
+<main class="app" id="app">
+
+  <!-- ===== 오늘의 시세 ===== -->
+  <section id="viewPrice" aria-label="오늘의 시세">
+    <header class="head">
+      <div class="head-text">
+        <h1>딸부자통신 중고매입표</h1>
+        <p class="basis" id="basis">기준일: 2026-12-29</p>
+      </div>
+      <div class="head-actions">
+        <button type="button" class="btn-soft" id="btnChangeTop">모델 변경</button>
+      </div>
+    </header>
+
+    <section class="hero" id="hero" aria-labelledby="heroName">
+      <div class="hero-top">
+        <svg class="hero-device" viewBox="0 0 96 96" aria-hidden="true">
+          <defs>
+            <linearGradient id="phBody" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/>
+              <stop offset="1" stop-color="#B9C7E4" stop-opacity=".72"/>
+            </linearGradient>
+            <linearGradient id="phScreen" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#6B93FF"/>
+              <stop offset="1" stop-color="#22C1A4"/>
+            </linearGradient>
+          </defs>
+          <rect x="27" y="8" width="42" height="80" rx="10" fill="url(#phBody)"/>
+          <rect x="31" y="14" width="34" height="66" rx="6" fill="#0E1420"/>
+          <rect x="33.5" y="17" width="29" height="57" rx="4" fill="url(#phScreen)" opacity=".92"/>
+          <rect x="43" y="10.5" width="10" height="2.4" rx="1.2" fill="#0E1420" opacity=".55"/>
+          <text x="48" y="51" text-anchor="middle" font-size="17" font-weight="800" fill="#FFFFFF" font-family="system-ui, sans-serif">₩</text>
+          <circle cx="48" cy="84" r="2" fill="#0E1420" opacity=".28"/>
+        </svg>
+        <div class="hero-id">
+          <p class="hero-kicker" id="heroKicker"></p>
+          <h2 class="hero-name" id="heroName"></h2>
+          <p class="hero-range">예상 매입가 D ~ A등급</p>
+        </div>
+      </div>
+      <div class="hero-fig">
+        <p class="hero-label">A등급 최고가</p>
+        <p class="hero-amount"><span id="heroAmount">0</span><span class="unit">원</span></p>
+        <p class="hero-sub" id="heroSub"></p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="gradeTitle">
+      <h2 id="gradeTitle">등급별 매입가</h2>
+      <div class="grade-cap" aria-hidden="true"><span>등급</span><span>상태</span><span>매입가</span></div>
+      <div class="grade-rows" id="gradeRows"></div>
+      <div class="notice">
+        <p>조회된 시세는 참고용 예상 매입가(매주 월요일 변동 가능)이며, 실제 매입가는 매장 기기 상태 확인 후 확정됩니다.</p>
+        <p class="notice-meta" id="noticeMeta"></p>
+        <p class="notice-tag" id="noticeTag" hidden></p>
+      </div>
+    </section>
+  </section>
+
+  <!-- ===== 모델 선택 ===== -->
+  <section id="viewPicker" aria-label="모델 선택" hidden>
+    <header class="picker-head">
+      <h1>모델 선택</h1>
+      <button type="button" class="icon-btn" id="btnPickerClose" aria-label="모델 선택 닫기"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </header>
+    <div class="searchbar" role="search">
+      <svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      <input id="searchInput" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="모델명 검색 (예: S24, 아이폰15, 플립)" aria-label="모델명 검색">
+      <button type="button" class="search-clear" id="searchClear" aria-label="검색어 지우기" hidden><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="card search-results" id="searchResults" hidden></div>
+    <div class="steps" id="steps"></div>
+  </section>
+  <noscript><p class="noscript">매입가를 확인하려면 브라우저의 자바스크립트를 켜 주세요.</p></noscript>
+</main>
+
+<!-- ===== 하단 고정 액션 ===== -->
+<div class="bottom-bar" id="bottomBar">
+  <div class="bottom-inner">
+    <button type="button" class="bb-more" id="btnChangeBottom">모델 변경</button>
+    <a class="bb-call" id="btnCall" href="tel:010-9798-1009">
+      <span class="bb-call-main">매입 문의하기</span>
+      <span class="bb-call-sub" id="bbPhone">010-9798-1009</span>
+    </a>
+  </div>
+</div>
+
+<script id="db" type="application/json">{"basis":"2026-12-29","applied":"2026-12-21","grades":{"A":"기기 정상 작동 및 외관 흠집이 없는 상태","B":"기능 문제없고 외관 흠집, 액정 흠집/잔상이 있는 상태 (생활기스, 잔기스 등)","C":"기능 문제없고, 외관 파손이 있는 상태 (깨짐, 뜸, 심한 흠집 등)","D":"기능 불량 또는 외관 심한 파손이 있는 상태 (심한 깨짐, 몸체 휨 등)"},"makers":[{"n":"삼성전자","s":[{"n":"갤럭시 S","m":[{"n":"갤럭시 S26","v":[["256GB",575000,505000,440000,265000],["512GB",575000,505000,440000,265000]]},{"n":"갤럭시 S26 플러스","v":[["256GB",645000,565000,480000,295000],["512GB",650000,565000,480000,295000]]},{"n":"갤럭시 S26 울트라","v":[["256GB",830000,760000,690000,305000],["512GB",830000,760000,690000,430000],["1TB",845000,765000,690000,430000]]},{"n":"갤럭시 S25 FE","v":[["기본",305000,265000,210000,100000]]},{"n":"갤럭시 S25 엣지","v":[["256GB",360000,300000,200000,145000],["512GB",365000,305000,200000,145000]]},{"n":"갤럭시 S25","v":[["256GB",395000,350000,265000,185000],["512GB",395000,350000,270000,190000]]},{"n":"갤럭시 S25 플러스","v":[["256GB",405000,360000,275000,190000],["512GB",405000,360000,280000,195000]]},{"n":"갤럭시 S25 울트라","v":[["256GB",595000,545000,465000,350000],["512GB",595000,545000,470000,355000],["1TB",605000,545000,470000,360000]]},{"n":"갤럭시 S24 FE","v":[["기본",215000,190000,145000,75000]]},{"n":"갤럭시 S24","v":[["256GB",285000,235000,170000,105000],["512GB",285000,235000,170000,105000]]},{"n":"갤럭시 S24 플러스","v":[["256GB",310000,245000,205000,115000],["512GB",310000,245000,205000,115000]]},{"n":"갤럭시 S24 울트라","v":[["256GB",465000,420000,365000,230000],["512GB",465000,420000,370000,235000],["1TB",470000,425000,370000,235000]]},{"n":"갤럭시 S23 FE","v":[["256GB",170000,130000,85000,45000]]},{"n":"갤럭시 S23+","v":[["256GB",205000,165000,115000,65000],["512GB",205000,165000,115000,65000]]},{"n":"갤럭시 S23 울트라","v":[["256GB",340000,305000,225000,140000],["512GB",340000,305000,225000,140000],["1TB",340000,305000,225000,140000]]},{"n":"갤럭시 S23","v":[["256GB",190000,155000,105000,45000],["512GB",190000,155000,105000,45000]]},{"n":"갤럭시 S22 울트라","v":[["1TB",230000,160000,105000,70000],["256GB",230000,150000,105000,70000],["512GB",230000,150000,105000,70000]]},{"n":"갤럭시 S21","v":[["기본",60000,30000,10000,0]]},{"n":"갤럭시 S21+","v":[["기본",65000,30000,20000,0]]},{"n":"갤럭시 S22+","v":[["기본",140000,105000,55000,0]]},{"n":"갤럭시 S22","v":[["기본",120000,90000,45000,0]]},{"n":"갤럭시 S21 울트라","v":[["256GB",130000,80000,55000,20000],["512GB",130000,80000,55000,20000]]},{"n":"갤럭시 S20 FE","v":[["기본",30000,15000,0,0]]},{"n":"갤럭시 S20 울트라","v":[["기본",120000,90000,60000,25000]]},{"n":"갤럭시 S20","v":[["기본",70000,45000,25000,0]]},{"n":"갤럭시 S20+","v":[["기본",80000,50000,25000,0]]},{"n":"갤럭시 S10","v":[["128GB",55000,40000,30000,0],["512GB",55000,40000,30000,0]]},{"n":"갤럭시 S10+","v":[["128GB",90000,70000,55000,0],["512GB",90000,70000,55000,0],["1TB",90000,70000,55000,0]]},{"n":"갤럭시 S10e","v":[["128GB",30000,20000,5000,0]]},{"n":"갤럭시 S10 5G","v":[["256GB",75000,50000,30000,0],["512GB",75000,50000,30000,0]]},{"n":"갤럭시 S9","v":[["기본",30000,15000,0,0]]},{"n":"갤럭시 S9+","v":[["64GB",35000,25000,5000,0],["256GB",35000,25000,5000,0]]},{"n":"갤럭시 S8","v":[["기본",15000,10000,0,0]]},{"n":"갤럭시 S8+","v":[["64GB",20000,15000,0,0],["128GB",20000,15000,0,0]]},{"n":"갤럭시 S7 엣지","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S7","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S6 엣지+","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S6","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S6 엣지","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S5 프라임","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S5 LTE-A","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S4 LTE-A","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S4 액티브","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S4 미니","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S4","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S3 LTE","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S3 3G","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S2 HD","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S2 LTE","v":[["기본",0,0,0,0]]},{"n":"갤럭시 S2","v":[["기본",0,0,0,0]]},{"n":"갤럭시S","v":[["기본",0,0,0,0]]}]},{"n":"갤럭시 Z 플립","m":[{"n":"갤럭시 Z 플립7 FE","v":[["기본",260000,170000,155000,50000]]},{"n":"갤럭시 Z 플립7","v":[["256GB",365000,295000,245000,105000],["512GB",365000,295000,245000,105000]]},{"n":"갤럭시 Z 플립6","v":[["256GB",220000,140000,105000,20000],["512GB",220000,140000,105000,20000]]},{"n":"갤럭시 Z 플립5","v":[["256GB",115000,70000,50000,0],["512GB",115000,70000,50000,0]]},{"n":"갤럭시 Z 플립4","v":[["256GB",35000,20000,5000,0],["512GB",35000,20000,5000,0]]},{"n":"갤럭시 Z 플립3","v":[["기본",75000,45000,30000,0]]},{"n":"갤럭시 Z 플립 5G","v":[["기본",50000,10000,0,0]]},{"n":"갤럭시 Z 플립","v":[["기본",45000,5000,0,0]]}]},{"n":"갤럭시 Z 폴드","m":[{"n":"갤럭시 Z 폴드7","v":[["256GB",765000,615000,585000,285000],["512GB",770000,615000,585000,285000],["1TB",775000,620000,585000,285000]]},{"n":"갤럭시 Z 폴드 SE","v":[["기본",530000,480000,440000,115000]]},{"n":"갤럭시 Z 폴드6","v":[["256GB",525000,400000,370000,95000],["512GB",525000,400000,370000,95000],["1TB",530000,410000,370000,95000]]},{"n":"갤럭시 Z 폴드5","v":[["256GB",385000,310000,260000,70000],["512GB",385000,310000,260000,70000],["1TB",385000,315000,260000,70000]]},{"n":"갤럭시 Z 폴드4","v":[["256GB",250000,190000,140000,20000],["512GB",250000,190000,140000,20000],["1TB",250000,190000,140000,20000]]},{"n":"갤럭시 Z 폴드3","v":[["256GB",235000,150000,120000,15000],["512GB",235000,150000,120000,15000]]},{"n":"갤럭시 Z 폴드2 5G","v":[["기본",210000,110000,55000,10000]]},{"n":"갤럭시 Z 폴드","v":[["기본",140000,45000,20000,0]]}]},{"n":"갤럭시 노트","m":[{"n":"갤럭시 노트20 5G","v":[["기본",95000,60000,40000,0]]},{"n":"갤럭시 노트20 울트라","v":[["기본",175000,150000,120000,40000]]},{"n":"갤럭시 노트10+","v":[["256GB",120000,85000,75000,0],["512GB",120000,85000,75000,0]]},{"n":"갤럭시 노트10","v":[["256GB",75000,45000,30000,0]]},{"n":"갤럭시 노트9","v":[["128GB",45000,35000,15000,0],["512GB",45000,35000,15000,0]]},{"n":"갤럭시 노트8","v":[["64GB",20000,15000,10000,0],["256GB",20000,15000,10000,0]]},{"n":"갤럭시 노트7 FE","v":[["기본",0,0,0,0]]},{"n":"갤럭시 노트7","v":[["기본",0,0,0,0]]},{"n":"갤럭시 노트5","v":[["기본",0,0,0,0]]},{"n":"갤럭시 노트4","v":[["기본",0,0,0,0]]},{"n":"갤럭시 노트4엣지","v":[["기본",0,0,0,0]]},{"n":"갤럭시 노트3 네오","v":[["기본",0,0,0,0]]},{"n":"갤럭시 노트3","v":[["기본",0,0,0,0]]},{"n":"갤럭시 노트2","v":[["기본",0,0,0,0]]},{"n":"갤럭시 노트1","v":[["기본",0,0,0,0]]}]},{"n":"갤럭시 A","m":[{"n":"갤럭시 A33 5G","v":[["기본",61000,41000,26000,0]]},{"n":"갤럭시 A23","v":[["기본",26000,15000,0,0]]},{"n":"갤럭시 점프4","v":[["기본",13000,1000,0,0]]},{"n":"갤럭시 퀀텀5","v":[["기본",110000,85000,50000,0]]},{"n":"갤럭시 A36","v":[["기본",85000,60000,25000,0]]},{"n":"갤럭시 A35","v":[["기본",90000,60000,30000,0]]},{"n":"갤럭시 A15","v":[["기본",20000,0,0,0]]},{"n":"갤럭시 A25","v":[["기본",45000,36000,26000,0]]},{"n":"갤럭시 점프3","v":[["기본",19000,0,0,0]]},{"n":"갤럭시 퀀텀4","v":[["기본",76000,61000,46000,0]]},{"n":"갤럭시 A24","v":[["기본",15000,5000,0,0]]},{"n":"갤럭시 A34","v":[["기본",56000,24000,10000,0]]},{"n":"갤럭시 와이드6","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A13","v":[["기본",0,0,0,0]]},{"n":"갤럭시 버디2","v":[["기본",2000,0,0,0]]},{"n":"갤럭시 퀀텀3","v":[["기본",24000,0,0,0]]},{"n":"갤럭시 점프2","v":[["기본",15000,0,0,0]]},{"n":"갤럭시 와이드5","v":[["기본",10000,0,0,0]]},{"n":"갤럭시 A22 버디","v":[["기본",8000,0,0,0]]},{"n":"갤럭시 A52s","v":[["기본",49000,37000,27000,0]]},{"n":"갤럭시 A32 5G","v":[["기본",17000,3000,0,0]]},{"n":"갤럭시 M12","v":[["기본",0,0,0,0]]},{"n":"갤럭시 퀀텀2","v":[["기본",25000,25000,8000,0]]},{"n":"갤럭시 A32","v":[["기본",26000,11000,0,0]]},{"n":"갤럭시 A42 5G","v":[["기본",25000,8000,0,0]]},{"n":"갤럭시 A12","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A21s","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A31","v":[["기본",12000,0,0,0]]},{"n":"갤럭시A퀀텀","v":[["기본",36000,17000,0,0]]},{"n":"갤럭시 A51","v":[["기본",33000,13000,0,0]]},{"n":"갤럭시 A10e","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A90 5G","v":[["기본",19000,7000,0,0]]},{"n":"갤럭시 A40","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A50","v":[["기본",1000,0,0,0]]},{"n":"갤럭시A10","v":[["기본",0,0,0,0]]},{"n":"갤럭시 와이드4","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A80","v":[["기본",49000,23000,0,0]]},{"n":"갤럭시 A30","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A70","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A9 PRO","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A53","v":[["기본",71000,51000,27000,0]]},{"n":"갤럭시 A9(2018)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A7(2018)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A8 STAR","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A6(2018)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A8(2018)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A8+","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A5(2017)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A7(2017)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A3(2017)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A8(2016)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A3(2016)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A7(2016)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A9","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A5(2016)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A8","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A7","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A3","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A5","v":[["기본",0,0,0,0]]},{"n":"갤럭시 A","v":[["기본",0,0,0,0]]}]},{"n":"갤럭시 J","m":[{"n":"갤럭시X Cover5","v":[["기본",0,0,0,0]]},{"n":"갤럭시 진2","v":[["기본",0,0,0,0]]},{"n":"갤럭시 J4+","v":[["기본",0,0,0,0]]},{"n":"갤럭시 J6","v":[["기본",0,0,0,0]]},{"n":"갤럭시 진","v":[["기본",0,0,0,0]]},{"n":"갤럭시 와이드3","v":[["기본",0,0,0,0]]},{"n":"갤럭시 J2 Pro","v":[["기본",0,0,0,0]]},{"n":"갤럭시 온7 프라임","v":[["기본",0,0,0,0]]},{"n":"갤럭시 J3(2017)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 J5(2017)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 J7(2017)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 와이드2","v":[["기본",0,0,0,0]]},{"n":"갤럭시 온7","v":[["기본",0,0,0,0]]},{"n":"갤럭시 와이드","v":[["기본",0,0,0,0]]},{"n":"갤럭시 J3(2016)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 J3 2016","v":[["기본",0,0,0,0]]},{"n":"갤럭시 J7(2016)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 J5(2016)","v":[["기본",0,0,0,0]]},{"n":"갤럭시 J7","v":[["기본",0,0,0,0]]},{"n":"갤럭시 J5","v":[["기본",0,0,0,0]]},{"n":"갤럭시 그랜드 맥스","v":[["기본",0,0,0,0]]},{"n":"갤럭시 그랜드2","v":[["기본",0,0,0,0]]},{"n":"갤럭시 그랜드","v":[["기본",0,0,0,0]]}]},{"n":"기타","m":[{"n":"갤럭시 M20","v":[["기본",0,0,0,0]]},{"n":"갤럭시 폴더2 LTE","v":[["기본",0,0,0,0]]},{"n":"갤럭시 폴더","v":[["기본",0,0,0,0]]},{"n":"갤럭시 폴더2 3G","v":[["기본",0,0,0,0]]},{"n":"갤럭시 알파","v":[["기본",0,0,0,0]]},{"n":"갤럭시 줌2","v":[["기본",0,0,0,0]]},{"n":"갤럭시 윈","v":[["기본",0,0,0,0]]},{"n":"갤럭시 라운드","v":[["기본",0,0,0,0]]},{"n":"갤럭시 줌","v":[["기본",0,0,0,0]]},{"n":"갤럭시 골든","v":[["기본",0,0,0,0]]},{"n":"갤럭시 메가","v":[["기본",0,0,0,0]]},{"n":"갤럭시 팝","v":[["기본",0,0,0,0]]},{"n":"갤럭시 R Style","v":[["기본",0,0,0,0]]},{"n":"갤럭시 M","v":[["기본",0,0,0,0]]},{"n":"갤럭시 넥서스","v":[["기본",0,0,0,0]]},{"n":"갤럭시 지오","v":[["기본",0,0,0,0]]},{"n":"갤럭시 호핀","v":[["기본",0,0,0,0]]},{"n":"넥서스 S","v":[["기본",0,0,0,0]]},{"n":"갤럭시 에이스","v":[["기본",0,0,0,0]]},{"n":"갤럭시 K","v":[["기본",0,0,0,0]]}]}]},{"n":"애플","s":[{"n":"iPhone 17","m":[{"n":"아이폰17e","v":[["256GB",455000,335000,265000,0],["512GB",595000,455000,365000,105000]]},{"n":"아이폰17","v":[["256GB",665000,535000,435000,240000],["512GB",740000,640000,520000,345000]]},{"n":"아이폰17 에어","v":[["256GB",630000,510000,360000,115000],["512GB",700000,605000,455000,210000],["1TB",750000,655000,485000,230000]]},{"n":"아이폰17 Pro","v":[["256GB",965000,795000,680000,395000],["512GB",1070000,890000,770000,485000],["1TB",1185000,950000,825000,535000]]},{"n":"아이폰17 Pro Max","v":[["256GB",1110000,1055000,940000,650000],["512GB",1290000,1140000,990000,730000],["1TB",1415000,1230000,1055000,775000],["2TB",1470000,1320000,1090000,790000]]}]},{"n":"iPhone 16","m":[{"n":"아이폰16e","v":[["128GB",360000,285000,200000,10000],["256GB",430000,345000,235000,40000],["512GB",495000,390000,240000,75000]]},{"n":"아이폰16","v":[["128GB",535000,390000,305000,170000],["256GB",625000,465000,365000,205000],["512GB",675000,495000,370000,210000]]},{"n":"아이폰16 Plus","v":[["128GB",550000,465000,310000,130000],["256GB",640000,540000,365000,190000],["512GB",715000,595000,380000,205000]]},{"n":"아이폰16 Pro","v":[["128GB",625000,510000,380000,220000],["256GB",700000,570000,425000,270000],["512GB",730000,605000,445000,285000],["1TB",660000,650000,460000,305000]]},{"n":"아이폰16 Pro Max","v":[["256GB",805000,660000,535000,275000],["512GB",900000,720000,595000,350000],["1TB",895000,760000,635000,370000]]}]},{"n":"iPhone 15","m":[{"n":"아이폰15 Pro","v":[["128GB",570000,465000,390000,235000],["256GB",600000,495000,445000,260000],["512GB",625000,515000,455000,270000],["1TB",650000,540000,460000,275000]]},{"n":"아이폰15","v":[["128GB",390000,285000,230000,105000],["256GB",445000,340000,260000,140000],["512GB",465000,355000,295000,150000]]},{"n":"아이폰15 Plus","v":[["128GB",420000,340000,265000,140000],["256GB",485000,385000,320000,190000],["512GB",545000,415000,330000,195000]]},{"n":"아이폰15 Pro Max","v":[["256GB",700000,590000,535000,235000],["512GB",755000,640000,610000,290000],["1TB",785000,665000,615000,295000]]}]},{"n":"iPhone 14","m":[{"n":"아이폰14","v":[["128GB",270000,200000,145000,60000],["256GB",320000,235000,165000,90000],["512GB",330000,245000,175000,95000]]},{"n":"아이폰14 Pro Max","v":[["128GB",585000,490000,365000,175000],["256GB",630000,545000,415000,210000],["512GB",650000,550000,425000,220000],["1TB",655000,565000,440000,235000]]},{"n":"아이폰14 Plus","v":[["128GB",305000,270000,155000,90000],["256GB",365000,315000,195000,105000],["512GB",370000,325000,200000,120000]]},{"n":"아이폰14 Pro","v":[["128GB",455000,365000,265000,145000],["256GB",510000,410000,305000,180000],["512GB",520000,415000,325000,195000],["1TB",570000,495000,450000,260000]]}]},{"n":"iPhone 13","m":[{"n":"아이폰13","v":[["128GB",180000,130000,105000,25000],["256GB",220000,160000,125000,35000],["512GB",220000,160000,130000,35000]]},{"n":"아이폰13 PRO MAX","v":[["128GB",370000,265000,215000,40000],["256GB",410000,290000,235000,75000],["512GB",425000,300000,245000,80000],["1TB",435000,310000,265000,90000]]},{"n":"아이폰13 MINI","v":[["128GB",135000,85000,55000,20000],["256GB",175000,125000,65000,0],["512GB",180000,130000,70000,5000]]},{"n":"아이폰13 PRO","v":[["128GB",245000,220000,175000,70000],["256GB",305000,260000,200000,110000],["512GB",310000,265000,210000,110000],["1TB",320000,270000,210000,115000]]}]},{"n":"iPhone 12","m":[{"n":"아이폰12","v":[["64GB",50000,35000,30000,0],["128GB",65000,60000,35000,0],["256GB",65000,60000,35000,0]]},{"n":"아이폰12 MINI","v":[["64GB",25000,20000,0,0],["128GB",40000,35000,5000,0],["256GB",45000,35000,5000,0]]},{"n":"아이폰12 PRO MAX","v":[["128GB",180000,145000,95000,30000],["256GB",200000,170000,110000,35000],["512GB",200000,170000,110000,35000]]},{"n":"아이폰12 PRO","v":[["128GB",120000,95000,80000,20000],["256GB",150000,115000,95000,35000],["512GB",155000,115000,95000,35000]]}]},{"n":"iPhone 11","m":[{"n":"아이폰11 PRO","v":[["64GB",45000,35000,20000,0],["256GB",50000,35000,30000,5000],["512GB",55000,45000,30000,5000]]},{"n":"아이폰11 PRO MAX","v":[["64GB",60000,50000,45000,10000],["256GB",75000,55000,50000,10000],["512GB",80000,75000,55000,15000]]},{"n":"아이폰11","v":[["64GB",30000,15000,10000,0],["128GB",25000,15000,5000,5000],["256GB",40000,20000,15000,10000]]}]},{"n":"iPhone X","m":[{"n":"아이폰XS","v":[["64GB",35000,25000,20000,0],["256GB",45000,40000,25000,0],["512GB",45000,40000,35000,10000]]},{"n":"아이폰XS MAX","v":[["64GB",65000,55000,35000,15000],["256GB",60000,55000,45000,30000],["512GB",70000,65000,50000,25000]]},{"n":"아이폰XR","v":[["64GB",30000,25000,15000,10000],["128GB",35000,30000,20000,15000],["256GB",50000,45000,30000,20000]]},{"n":"아이폰X","v":[["64GB",10000,5000,0,0],["256GB",15000,10000,0,0]]}]},{"n":"iPhone 8","m":[{"n":"아이폰8","v":[["64GB",35000,1000,0,0],["128GB",30000,0,0,0],["256GB",45000,8000,0,0]]},{"n":"아이폰8Plus","v":[["64GB",55000,10000,3000,0],["128GB",64000,27000,21000,0],["256GB",64000,27000,21000,0]]}]},{"n":"iPhone 7","m":[{"n":"아이폰7Plus","v":[["32GB",25000,0,0,0],["128GB",39000,0,0,0],["256GB",39000,0,0,0]]},{"n":"아이폰7","v":[["32GB",6000,0,0,0],["128GB",15000,0,0,0],["256GB",15000,0,0,0]]}]},{"n":"iPhone 6","m":[{"n":"아이폰6S","v":[["16GB",0,0,0,0],["32GB",0,0,0,0],["64GB",0,0,0,0],["128GB",0,0,0,0]]},{"n":"아이폰6SPlus","v":[["16GB",0,0,0,0],["32GB",0,0,0,0],["64GB",2000,0,0,0],["128GB",2000,0,0,0]]},{"n":"아이폰6Plus","v":[["16GB",0,0,0,0],["32GB",0,0,0,0],["64GB",0,0,0,0],["128GB",0,0,0,0]]},{"n":"아이폰6","v":[["16GB",0,0,0,0],["32GB",0,0,0,0],["64GB",0,0,0,0],["128GB",0,0,0,0]]}]},{"n":"iPhone 5","m":[{"n":"아이폰5S","v":[["16GB",0,0,0,0],["32GB",0,0,0,0],["64GB",0,0,0,0]]},{"n":"아이폰5C","v":[["16GB",0,0,0,0],["32GB",0,0,0,0]]},{"n":"아이폰5","v":[["16GB",0,0,0,0],["32GB",0,0,0,0]]}]},{"n":"iPhone 4","m":[{"n":"아이폰4S 8G","v":[["기본",0,0,0,0]]},{"n":"아이폰4S","v":[["16GB",0,0,0,0],["32GB",0,0,0,0],["64GB",0,0,0,0]]},{"n":"아이폰4 8G","v":[["기본",0,0,0,0]]},{"n":"아이폰4","v":[["16GB",0,0,0,0],["32GB",0,0,0,0]]}]},{"n":"iPhone 3","m":[{"n":"아이폰3GS 8G","v":[["기본",0,0,0,0]]},{"n":"아이폰3GS","v":[["16GB",0,0,0,0],["32GB",0,0,0,0]]}]},{"n":"iPhone SE","m":[{"n":"아이폰SE","v":[["16GB",0,0,0,0],["32GB",0,0,0,0],["64GB",0,0,0,0],["128GB",0,0,0,0]]}]},{"n":"iPhone SE2","m":[{"n":"아이폰SE2","v":[["64GB",25000,15000,10000,5000],["128GB",40000,30000,25000,15000],["256GB",40000,25000,20000,15000]]}]},{"n":"iPhone SE3","m":[{"n":"아이폰SE3","v":[["64GB",15000,0,0,0],["128GB",60000,5000,0,0],["256GB",100000,30000,0,0]]}]}]},{"n":"LG전자","s":[{"n":"G 시리즈","m":[{"n":"벨벳 4G LTE","v":[["기본",49000,10000,0,0]]},{"n":"벨벳","v":[["기본",40000,1000,0,0]]},{"n":"G8","v":[["기본",0,0,0,0]]},{"n":"G7","v":[["기본",0,0,0,0],["64GB",0,0,0,0],["128GB",0,0,0,0]]},{"n":"G6","v":[["기본",0,0,0,0],["32GB",0,0,0,0],["64GB",0,0,0,0]]},{"n":"G6 플러스","v":[["기본",0,0,0,0]]},{"n":"G5","v":[["기본",0,0,0,0]]},{"n":"G4","v":[["기본",0,0,0,0]]},{"n":"G 스타일로","v":[["기본",0,0,0,0]]},{"n":"G Flex2","v":[["기본",0,0,0,0]]},{"n":"G3 스크린","v":[["기본",0,0,0,0]]},{"n":"G3 A","v":[["기본",0,0,0,0]]},{"n":"G3 캣6","v":[["기본",0,0,0,0]]},{"n":"G3 비트","v":[["기본",0,0,0,0]]},{"n":"G3","v":[["기본",0,0,0,0]]},{"n":"G PRO2","v":[["기본",0,0,0,0]]},{"n":"G FLAX","v":[["기본",0,0,0,0]]},{"n":"G2","v":[["기본",0,0,0,0]]}]},{"n":"LG윙 시리즈","m":[{"n":"LG윙","v":[["기본",130000,70000,31000,0]]}]},{"n":"Q 시리즈","m":[{"n":"Q52","v":[["기본",0,0,0,0]]},{"n":"LG Q31","v":[["기본",0,0,0,0]]},{"n":"LG Q92 5G","v":[["기본",10000,0,0,0]]},{"n":"Q61","v":[["기본",0,0,0,0]]},{"n":"Q51","v":[["기본",0,0,0,0]]},{"n":"Q70","v":[["기본",0,0,0,0]]},{"n":"Q9 One","v":[["기본",0,0,0,0]]},{"n":"Q9","v":[["기본",0,0,0,0]]},{"n":"Q8+","v":[["기본",0,0,0,0]]},{"n":"Q7","v":[["기본",0,0,0,0]]},{"n":"Q7+","v":[["기본",0,0,0,0]]},{"n":"Q6","v":[["기본",0,0,0,0]]},{"n":"Q8","v":[["기본",0,0,0,0]]},{"n":"Q6+","v":[["기본",0,0,0,0]]}]},{"n":"V 시리즈","m":[{"n":"V50s ThinQ","v":[["기본",49000,10000,0,0]]},{"n":"V50","v":[["기본",40000,1000,0,0]]},{"n":"V40","v":[["기본",0,0,0,0]]},{"n":"V35","v":[["기본",0,0,0,0]]},{"n":"V30","v":[["기본",0,0,0,0]]},{"n":"V30S THINQ","v":[["기본",0,0,0,0]]},{"n":"V20","v":[["기본",0,0,0,0]]},{"n":"V10","v":[["기본",0,0,0,0]]}]},{"n":"X 시리즈","m":[{"n":"X2 2019","v":[["기본",0,0,0,0]]},{"n":"X6 2019","v":[["기본",0,0,0,0]]},{"n":"X4 2019","v":[["기본",0,0,0,0]]},{"n":"X2","v":[["기본",0,0,0,0]]},{"n":"X5","v":[["기본",0,0,0,0]]},{"n":"X4","v":[["기본",0,0,0,0]]},{"n":"X4+","v":[["기본",0,0,0,0]]},{"n":"X401","v":[["기본",0,0,0,0]]},{"n":"X500","v":[["기본",0,0,0,0]]},{"n":"X400","v":[["기본",0,0,0,0]]},{"n":"X300","v":[["기본",0,0,0,0]]},{"n":"X POWER","v":[["기본",0,0,0,0]]},{"n":"X Screen","v":[["기본",0,0,0,0]]},{"n":"X 스킨","v":[["기본",0,0,0,0]]},{"n":"X캠","v":[["기본",0,0,0,0]]}]},{"n":"기타","m":[{"n":"LG 폴더2","v":[["기본",0,0,0,0]]},{"n":"BTS EDITION","v":[["기본",0,0,0,0]]},{"n":"LG 폴더","v":[["기본",0,0,0,0]]},{"n":"스마트폴더","v":[["기본",0,0,0,0]]},{"n":"U","v":[["기본",0,0,0,0]]},{"n":"스타일러스2","v":[["기본",0,0,0,0]]},{"n":"K10","v":[["기본",0,0,0,0]]},{"n":"클래스","v":[["기본",0,0,0,0]]},{"n":"와인재즈폰","v":[["기본",0,0,0,0]]},{"n":"젠틀","v":[["기본",0,0,0,0]]},{"n":"마그나","v":[["기본",0,0,0,0]]},{"n":"밴드플레이","v":[["기본",0,0,0,0]]},{"n":"볼트","v":[["기본",0,0,0,0]]},{"n":"와인스마트 3G","v":[["기본",0,0,0,0]]},{"n":"아이스크림폰","v":[["기본",0,0,0,0]]},{"n":"AKA","v":[["기본",0,0,0,0]]},{"n":"와인스마트","v":[["기본",0,0,0,0]]},{"n":"F70","v":[["기본",0,0,0,0]]},{"n":"L70","v":[["기본",0,0,0,0]]},{"n":"프라다 3.0","v":[["기본",0,0,0,0]]},{"n":"프라다","v":[["기본",0,0,0,0]]}]},{"n":"넥서스","m":[{"n":"넥서스 5X","v":[["기본",0,0,0,0]]},{"n":"넥서스 6","v":[["기본",0,0,0,0]]},{"n":"넥서스 5","v":[["기본",0,0,0,0]]},{"n":"넥서스 7","v":[["기본",0,0,0,0]]},{"n":"넥서스 4","v":[["기본",0,0,0,0]]}]},{"n":"옵티머스","m":[{"n":"옵티머스 GX2","v":[["기본",0,0,0,0]]},{"n":"옵티머스 GX","v":[["기본",0,0,0,0]]},{"n":"옵티머스 뷰3","v":[["기본",0,0,0,0]]},{"n":"옵티머스 GK","v":[["기본",0,0,0,0]]},{"n":"옵티머스 LTE3","v":[["기본",0,0,0,0]]},{"n":"옵티머스 G PRO","v":[["기본",0,0,0,0]]},{"n":"옵티머스 G","v":[["기본",0,0,0,0]]},{"n":"옵티머스 뷰2","v":[["기본",0,0,0,0]]},{"n":"옵티머스 LTE2","v":[["기본",0,0,0,0]]},{"n":"옵티머스 뷰","v":[["기본",0,0,0,0]]},{"n":"옵티머스 태그","v":[["기본",0,0,0,0]]},{"n":"옵티머스 3D 2","v":[["기본",0,0,0,0]]},{"n":"옵티머스 LTE","v":[["기본",0,0,0,0]]},{"n":"옵티머스 Q2","v":[["기본",0,0,0,0]]},{"n":"옵티머스 EX","v":[["기본",0,0,0,0]]},{"n":"옵티머스 3D","v":[["기본",0,0,0,0]]},{"n":"옵티머스 빅","v":[["기본",0,0,0,0]]},{"n":"옵티머스 블랙","v":[["기본",0,0,0,0]]},{"n":"옵티머스 2X","v":[["기본",0,0,0,0]]},{"n":"옵티머스 마하","v":[["기본",0,0,0,0]]},{"n":"옵티머스 시크","v":[["기본",0,0,0,0]]},{"n":"옵티머스 원","v":[["기본",0,0,0,0]]},{"n":"옵티머스 Z","v":[["기본",0,0,0,0]]},{"n":"옵티머스 Q","v":[["기본",0,0,0,0]]}]},{"n":"옵티머스기타","m":[{"n":"넥서스 5X","v":[["기본",0,0,0,0]]}]}]}]}</script>
+<script>
+(function () {
+  'use strict';
+
+  var DB = JSON.parse(document.getElementById('db').textContent);
+  var GRADES = ['A', 'B', 'C', 'D'];
+
+  function $(id) { return document.getElementById(id); }
+  function fmt(n) { return Number(n || 0).toLocaleString('ko-KR'); }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c];
+    });
+  }
+
+  /* ---------- data ---------- */
+  var makers = [];
+  var refById = {};
+  var searchIndex = [];
+
+  function buildMakers() {
+    makers = [];
+    refById = {};
+    DB.makers.forEach(function (mk, mi) {
+      var mObj = { id: 'm' + mi, name: mk.n, series: [] };
+      mk.s.forEach(function (sr, si) {
+        var sObj = { id: mObj.id + 's' + si, name: sr.n, models: [] };
+        sr.m.forEach(function (mo, oi) {
+          var oObj = { id: sObj.id + 'o' + oi, name: mo.n, variants: [] };
+          mo.v.forEach(function (v, vi) {
+            var label = v[0];
+            var vObj = { id: oObj.id + 'v' + vi, label: label, mem: label === '기본' ? '' : label, p: [v[1], v[2], v[3], v[4]] };
+            oObj.variants.push(vObj);
+            refById[vObj.id] = { maker: mObj, series: sObj, model: oObj, variant: vObj };
+          });
+          sObj.models.push(oObj);
+        });
+        mObj.series.push(sObj);
+      });
+      makers.push(mObj);
+    });
+    buildSearchIndex();
+  }
+
+  function buildSearchIndex() {
+    searchIndex = [];
+    makers.forEach(function (mk, mi) {
+      mk.series.forEach(function (sr, si) {
+        sr.models.forEach(function (mo, moi) {
+          searchIndex.push({
+            mi: mi, si: si, moi: moi,
+            nname: norm(mo.name),
+            nmeta: norm(mk.name + ' ' + sr.name + ' ' + mo.name),
+            meta: mk.name + ' · ' + sr.name
+          });
+        });
+      });
+    });
+  }
+
+  function norm(s) { return String(s == null ? '' : s).toLowerCase().replace(/\s+/g, ''); }
+
+  /* ---------- current selection ---------- */
+  var cur = null;
+  function setCurById(id) {
+    var r = refById[id];
+    if (r) { cur = r; return true; }
+    return false;
+  }
+  function fallbackCur() {
+    for (var i = 0; i < makers.length; i++) {
+      var m = makers[i];
+      if (m.series.length && m.series[0].models.length && m.series[0].models[0].variants.length) {
+        cur = refById[m.series[0].models[0].variants[0].id];
+        return;
+      }
+    }
+  }
+
+  /* ---------- price view ---------- */
+  function renderPrice() {
+    if (!cur) return;
+    var m = cur.maker, s = cur.series, mo = cur.model, v = cur.variant;
+    var p = v.p;
+    $('heroKicker').textContent = m.name + ' · ' + s.name;
+    $('heroName').innerHTML = esc(mo.name) + (v.mem ? ' <span class="mem">' + esc(v.mem) + '</span>' : '');
+    $('heroAmount').textContent = fmt(p[0]);
+    $('heroSub').textContent = 'D등급 ' + fmt(p[3]) + '원 ~ A등급 ' + fmt(p[0]) + '원';
+
+    var rows = $('gradeRows');
+    rows.innerHTML = '';
+    GRADES.forEach(function (g, i) {
+      var row = document.createElement('div');
+      row.className = 'grade-row' + (i === 0 ? ' is-top' : '');
+      row.setAttribute('data-grade', g);
+      var name = document.createElement('span');
+      name.className = 'g-name';
+      name.textContent = g + '등급';
+      var desc = document.createElement('span');
+      desc.className = 'g-desc';
+      desc.textContent = DB.grades[g] || '';
+      var price = document.createElement('span');
+      price.className = 'g-price';
+      price.innerHTML = esc(fmt(p[i])) + '<span class="unit">원</span>';
+      row.appendChild(name);
+      row.appendChild(desc);
+      row.appendChild(price);
+      rows.appendChild(row);
+    });
+
+    var nt = $('noticeTag');
+    if (p[0] <= 1000) {
+      nt.hidden = false;
+      nt.textContent = '시세가 1,000원 이하로 조회되어 매입이 어려운 기종입니다.';
+    } else {
+      nt.hidden = true;
+      nt.textContent = '';
+    }
+  }
+
+  var appEl = $('app'), viewPrice = $('viewPrice'), viewPicker = $('viewPicker'), bottomBar = $('bottomBar');
+
+  function showPrice() {
+    viewPicker.hidden = true;
+    viewPrice.hidden = false;
+    bottomBar.hidden = false;
+    appEl.classList.remove('is-picker');
+    window.scrollTo(0, 0);
+  }
+
+  function chooseVariant(ref) {
+    cur = ref;
+    renderPrice();
+    showPrice();
+  }
+
+  /* ---------- picker ---------- */
+  var pick = { active: 0, mi: -1, si: -1, moi: -1, vi: -1 };
+
+  function openPicker() {
+    pick = { active: 0, mi: -1, si: -1, moi: -1, vi: -1 };
+    if (cur) {
+      var mi = makers.indexOf(cur.maker);
+      var si = mi >= 0 ? makers[mi].series.indexOf(cur.series) : -1;
+      var moi = si >= 0 ? makers[mi].series[si].models.indexOf(cur.model) : -1;
+      var vi = moi >= 0 ? makers[mi].series[si].models[moi].variants.indexOf(cur.variant) : -1;
+      if (mi >= 0 && si >= 0 && moi >= 0 && vi >= 0) {
+        pick.mi = mi; pick.si = si; pick.moi = moi; pick.vi = vi; pick.active = 3;
+      }
+    }
+    $('searchInput').value = '';
+    $('searchClear').hidden = true;
+    $('searchResults').hidden = true;
+    $('searchResults').innerHTML = '';
+    $('steps').hidden = false;
+    viewPrice.hidden = true;
+    viewPicker.hidden = false;
+    bottomBar.hidden = true;
+    appEl.classList.add('is-picker');
+    renderPicker();
+    window.scrollTo(0, 0);
+  }
+
+  function stepState(i, pick) {
+    var ok = i === 0 ? pick.mi >= 0 : i === 1 ? pick.si >= 0 : i === 2 ? pick.moi >= 0 : pick.vi >= 0;
+    if (i === pick.active) return 'active';
+    if (ok) return 'done';
+    return 'locked';
+  }
+
+  function optButton(label, note, pressed, onClick, cls) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'opt' + (cls ? ' ' + cls : '');
+    b.setAttribute('aria-pressed', pressed ? 'true' : 'false');
+    var s = document.createElement('span');
+    s.className = 'opt-label';
+    s.textContent = label;
+    b.appendChild(s);
+    if (note) {
+      var n = document.createElement('span');
+      n.className = 'opt-note';
+      n.textContent = note;
+      b.appendChild(n);
+    }
+    b.addEventListener('click', onClick);
+    return b;
+  }
+
+  function chevronSvg(up) {
+    return '<svg class="glyph chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + (up ? 'm6 15 6-6 6 6' : 'm6 9 6 6 6-6') + '"/></svg>';
+  }
+
+  function buildOptions(i) {
+    var box = document.createElement('div');
+    if (i === 0) {
+      box.className = 'opt-grid';
+      makers.forEach(function (mk, mi) {
+        box.appendChild(optButton(mk.name, '', pick.mi === mi, function () {
+          pick.mi = mi; pick.si = -1; pick.moi = -1; pick.vi = -1; pick.active = 1;
+          renderPicker(); scrollActive();
+        }));
+      });
+    } else if (i === 1) {
+      box.className = 'opt-grid';
+      makers[pick.mi].series.forEach(function (sr, si) {
+        box.appendChild(optButton(sr.name, '', pick.si === si, function () {
+          pick.si = si; pick.moi = -1; pick.vi = -1; pick.active = 2;
+          renderPicker(); scrollActive();
+        }));
+      });
+    } else if (i === 2) {
+      box.className = 'opt-grid';
+      var mk = makers[pick.mi], sr = mk.series[pick.si];
+      sr.models.forEach(function (mo, moi) {
+        box.appendChild(optButton(mo.name, '', pick.moi === moi, function () {
+          pick.moi = moi; pick.vi = -1; pick.active = 3;
+          renderPicker(); scrollActive();
+        }));
+      });
+    } else if (i === 3) {
+      box.className = 'opt-col';
+      var mk3 = makers[pick.mi], sr3 = mk3.series[pick.si], mo3 = sr3.models[pick.moi];
+      mo3.variants.forEach(function (v, vi) {
+        var label = v.mem ? v.mem : '기본 용량';
+        box.appendChild(optButton(label, 'A등급 ' + fmt(v.p[0]) + '원', pick.vi === vi, function () {
+          chooseVariant({ maker: mk3, series: sr3, model: mo3, variant: v });
+        }, 'opt-wide'));
+      });
+    }
+    return box;
+  }
+
+  var STEP_TITLES = ['제조사', '시리즈', '모델', '저장용량'];
+
+  function renderPicker() {
+    var wrap = $('steps');
+    wrap.innerHTML = '';
+    for (var i = 0; i < 4; i++) {
+      var state = stepState(i, pick);
+      var card = document.createElement('section');
+      card.className = 'step-card' + (state === 'active' ? ' is-active' : '') + (state === 'done' ? ' is-done' : '') + (state === 'locked' ? ' is-locked' : '');
+      card.setAttribute('data-step', i);
+
+      var val = '';
+      if (i === 0 && pick.mi >= 0) val = makers[pick.mi].name;
+      if (i === 1 && pick.si >= 0) val = makers[pick.mi].series[pick.si].name;
+      if (i === 2 && pick.moi >= 0) val = makers[pick.mi].series[pick.si].models[pick.moi].name;
+      if (i === 3 && pick.vi >= 0) val = makers[pick.mi].series[pick.si].models[pick.moi].variants[pick.vi].label;
+
+      var head = document.createElement('button');
+      head.type = 'button';
+      head.className = 'step-head';
+      head.setAttribute('aria-expanded', state === 'active' ? 'true' : 'false');
+      if (state === 'locked' || state === 'active') head.disabled = state === 'locked';
+      head.innerHTML = '<span class="step-num">' + (i + 1) + '</span>' +
+        '<span class="step-title">' + STEP_TITLES[i] + '</span>' +
+        (state !== 'active' && val ? '<span class="step-value">' + esc(val) + '</span>' : '') +
+        (state === 'locked' ? '' : chevronSvg(state === 'active'));
+      head.addEventListener('click', (function (idx, st) {
+        return function () {
+          if (st !== 'done') return;
+          pick.active = idx;
+          if (idx <= 0) pick.si = -1;
+          if (idx <= 1) pick.moi = -1;
+          if (idx <= 2) pick.vi = -1;
+          renderPicker();
+          scrollActive();
+        };
+      })(i, state));
+      card.appendChild(head);
+
+      if (state === 'active') {
+        var body = document.createElement('div');
+        body.className = 'step-body';
+        body.appendChild(buildOptions(i));
+        card.appendChild(body);
+      }
+      wrap.appendChild(card);
+    }
+  }
+
+  function scrollActive() {
+    var el = $('steps').querySelector('.step-card.is-active');
+    if (!el) return;
+    var reduce = false;
+    try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+    try {
+      var top = el.getBoundingClientRect().top + window.pageYOffset - 12;
+      window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
+    } catch (e) {
+      el.scrollIntoView();
+    }
+  }
+
+  /* ---------- search ---------- */
+  function doSearch() {
+    var raw = $('searchInput').value;
+    var q = norm(raw);
+    var resBox = $('searchResults');
+    var steps = $('steps');
+    $('searchClear').hidden = !raw;
+    if (!q) {
+      resBox.hidden = true;
+      resBox.innerHTML = '';
+      steps.hidden = false;
+      return;
+    }
+    var hits = [];
+    searchIndex.forEach(function (it) {
+      var score = -1;
+      if (it.nname.indexOf(q) === 0) score = 0;
+      else if (it.nname.indexOf(q) > 0) score = 1;
+      else if (it.nmeta.indexOf(q) >= 0) score = 2;
+      if (score >= 0) hits.push({ it: it, score: score, idx: hits.length });
+    });
+    hits.sort(function (a, b) { return a.score - b.score || a.idx - b.idx; });
+    var total = hits.length;
+    var MAX = 40;
+    var shown = hits.slice(0, MAX);
+
+    resBox.innerHTML = '';
+    steps.hidden = true;
+    resBox.hidden = false;
+
+    var cap = document.createElement('p');
+    cap.className = 'res-count';
+    cap.textContent = total === 0 ? '검색 결과가 없습니다.' : ('검색 결과 ' + total + '개' + (total > MAX ? ' · 상위 ' + MAX + '개 표시' : ''));
+    resBox.appendChild(cap);
+
+    if (total === 0) {
+      var hint = document.createElement('p');
+      hint.className = 'res-empty';
+      hint.textContent = '다른 검색어로 찾아보세요. (예: S24, 아이폰15, 플립)';
+      resBox.appendChild(hint);
+      return;
+    }
+    if (total > MAX) {
+      var more = document.createElement('p');
+      more.className = 'res-empty';
+      more.textContent = '검색어를 더 구체적으로 입력하면 원하는 기종을 빨리 찾을 수 있어요.';
+      resBox.appendChild(more);
+    }
+    shown.forEach(function (h) {
+      var it = h.it;
+      var mk = makers[it.mi], sr = mk.series[it.si], mo = sr.models[it.moi];
+      var row = document.createElement('div');
+      row.className = 'srow';
+
+      var info = document.createElement('div');
+      info.className = 'srow-info';
+      var nm = document.createElement('p');
+      nm.className = 'srow-name';
+      nm.textContent = mo.name;
+      var mt = document.createElement('p');
+      mt.className = 'srow-meta';
+      mt.textContent = it.meta;
+      info.appendChild(nm);
+      info.appendChild(mt);
+      row.appendChild(info);
+
+      var vars = document.createElement('div');
+      vars.className = 'srow-vars';
+      mo.variants.forEach(function (v) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'chip';
+        b.textContent = v.mem ? v.mem : '기본 용량';
+        b.addEventListener('click', function () {
+          chooseVariant({ maker: mk, series: sr, model: mo, variant: v });
+        });
+        vars.appendChild(b);
+      });
+      row.appendChild(vars);
+      resBox.appendChild(row);
+    });
+  }
+
+  /* ---------- events ---------- */
+  buildMakers();
+  fallbackCur();
+  renderPrice();
+
+  $('basis').textContent = '기준일: ' + DB.basis;
+  $('noticeMeta').textContent = '시세 적용일 ' + DB.applied + ' · 기준일 ' + DB.basis + ' · 출시 3개월 미만 최신폰은 시세 미제공';
+  $('bbPhone').textContent = '010-9798-1009';
+
+  $('btnChangeTop').addEventListener('click', openPicker);
+  $('btnChangeBottom').addEventListener('click', openPicker);
+  $('btnPickerClose').addEventListener('click', showPrice);
+  $('searchInput').addEventListener('input', doSearch);
+  $('searchClear').addEventListener('click', function () {
+    $('searchInput').value = '';
+    doSearch();
+    $('searchInput').focus();
+  });
+})();
+</script>
+</body>
+</html>
