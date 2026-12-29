@@ -250,6 +250,10 @@ input { font: inherit; color: inherit; }
 .pop-wide .pop-name { grid-area: name; font-size: 15.5px; }
 .pop-wide .pop-tags { grid-area: tags; justify-content: flex-start; }
 .pop-wide .pop-price { grid-area: price; font-size: 19px; }
+@media (min-width: 560px) {
+  .pop-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  .pop-card.pop-wide { grid-column: span 2; }
+}
 
 .home-check { text-align: center; margin-top: 18px; font-size: 11px; letter-spacing: .34em; color: #2E4E80; }
 .home-arc { display: block; width: calc(100% + 40px); margin: 8px -20px 0; height: 44px; }
