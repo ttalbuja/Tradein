@@ -11,9 +11,14 @@
 <meta property="og:title" content="딸부자통신 중고매입표">
 <meta property="og:description" content="삼성·애플·LG 345모델 등급별 중고폰 예상 매입가를 바로 확인해 보세요.">
 <meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://ttalbuja.github.io/Tradein/store.jpg">
+<meta property="og:image:width" content="960">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="딸부자통신 매장 전경">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="딸부자통신 중고매입표">
 <meta name="twitter:description" content="삼성·애플·LG 345모델 등급별 중고폰 예상 매입가를 바로 확인해 보세요.">
+<meta name="twitter:image" content="https://ttalbuja.github.io/Tradein/store.jpg">
 <meta name="theme-color" content="#101114">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%F0%9F%93%B1%3C/text%3E%3C/svg%3E">
 <style>
@@ -238,7 +243,7 @@ input { font: inherit; color: inherit; }
 
 .home-check { text-align: center; margin-top: 20px; font-size: 11px; letter-spacing: .34em; color: #33544C; }
 .home-arc { display: block; width: calc(100% + 40px); margin: 8px -20px 0; height: 44px; }
-.home-foot { background: #FFFFFF; text-align: center; padding: 2px 20px calc(24px + env(safe-area-inset-bottom)); }
+.home-foot { background: #FFFFFF; text-align: center; padding: 2px 20px 10px; }
 .pop-date { font-size: 12.5px; color: #47635D; }
 .cta-pill {
   display: inline-flex; align-items: center; justify-content: center;
@@ -247,6 +252,50 @@ input { font: inherit; color: inherit; }
   transition: transform .12s ease-out;
 }
 .cta-pill:active { transform: scale(.97); }
+
+/* ---------- store info ---------- */
+.store-wrap { padding: 2px 16px calc(28px + env(safe-area-inset-bottom)); }
+.store-card {
+  background: var(--card); border-radius: 20px; margin-top: 12px;
+  min-width: 0; text-align: left; overflow: hidden;
+}
+.store-wrap .store-card {
+  margin: 0 auto; max-width: 648px; box-shadow: 0 6px 18px rgb(10 40 34 / .06);
+}
+.store-photo { background: var(--fill); }
+.store-photo img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.store-body { padding: 18px 16px 16px; }
+.store-title { font-size: 16px; font-weight: 800; letter-spacing: -0.01em; }
+.store-list { display: grid; margin: 8px 0 0; }
+.store-row {
+  display: grid; grid-template-columns: 60px minmax(0, 1fr); column-gap: 8px; align-items: baseline;
+  padding: 6px 0;
+}
+.store-row + .store-row { border-top: 1px solid var(--fill); }
+.store-row dt { font-size: 12.5px; font-weight: 600; color: var(--quiet); }
+.store-row dd { margin: 0; min-width: 0; font-size: 14px; font-weight: 600; line-height: 1.5; }
+.store-phone {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px;
+  color: var(--text); font-weight: 700; text-decoration: underline; text-underline-offset: 3px;
+}
+.store-addr { display: inline-block; padding: 6px 0; }
+.store-map {
+  display: inline-flex; align-items: center; gap: 3px; min-height: 44px; padding: 0 12px;
+  margin-top: 2px; border-radius: 999px; background: var(--fill); color: var(--text);
+  font-size: 13px; font-weight: 700; text-decoration: none;
+  transition: transform .12s ease-out;
+}
+.store-map:active { transform: scale(.97); }
+.store-actions { display: flex; gap: 8px; margin-top: 12px; }
+.store-btn {
+  flex: 1; min-width: 0; min-height: 52px; padding: 6px 10px; border-radius: 14px;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 15px; font-weight: 700; text-decoration: none; text-align: center;
+  transition: transform .12s ease-out;
+}
+.store-btn:active { transform: scale(.97); }
+.store-btn-call { background: var(--key); color: var(--on-key); }
+.store-btn-kakao { background: #FEE500; color: #191919; }
 
 /* ---------- detail head ---------- */
 .detail-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 2px 0 0; }
@@ -279,6 +328,14 @@ input { font: inherit; color: inherit; }
   transition: transform .12s ease-out;
 }
 .bb-more:active, .bb-call:active { transform: scale(.97); }
+.bb-kakao {
+  flex: 1; min-width: 0; min-height: 52px; padding: 6px 10px; border-radius: 12px;
+  background: #FEE500; color: #191919; text-decoration: none;
+  display: flex; align-items: center; justify-content: center; line-height: 1.2;
+  font-size: 15px; font-weight: 700; white-space: nowrap;
+  transition: transform .12s ease-out;
+}
+.bb-more:active, .bb-kakao:active, .bb-call:active { transform: scale(.97); }
 .bb-call-main { font-size: 15.5px; font-weight: 700; }
 .bb-call-sub { margin-top: 2px; font-size: 11.5px; font-weight: 500; opacity: .74; }
 
@@ -401,6 +458,38 @@ input { font: inherit; color: inherit; }
       <p class="pop-date" id="popDate"></p>
       <button type="button" class="cta-pill" id="btnGoPicker">시세 조회하기</button>
     </div>
+    <div class="store-wrap">
+      <section class="store-card" aria-labelledby="storeTitleHome">
+        <!-- 매장 사진: 이 파일과 같은 폴더의 store.jpg 를 불러옵니다. 파일이 없으면 사진 칸이 표시되지 않습니다. -->
+        <div class="store-photo" hidden>
+          <img alt="딸부자통신 매장 전경">
+        </div>
+        <div class="store-body">
+          <h2 class="store-title" id="storeTitleHome">딸부자통신 매장 안내</h2>
+          <dl class="store-list">
+            <div class="store-row">
+              <dt>전화</dt>
+              <dd><a class="store-phone" href="tel:010-9798-1009">010-9798-1009</a></dd>
+            </div>
+            <div class="store-row">
+              <dt>주소</dt>
+              <dd>
+                <span class="store-addr">강원특별자치도 원주시 흥양로 4 (태장동) 딸부자통신</span>
+                <a class="store-map" href="https://map.naver.com/p/search/강원특별자치도%20원주시%20흥양로%204%20딸부자통신" target="_blank" rel="noopener">지도 보기</a>
+              </dd>
+            </div>
+            <div class="store-row">
+              <dt>영업시간</dt>
+              <dd>09:30 ~ 19:30</dd>
+            </div>
+          </dl>
+          <div class="store-actions">
+            <a class="store-btn store-btn-call" href="tel:010-9798-1009">전화 문의</a>
+            <a class="store-btn store-btn-kakao" href="https://pf.kakao.com/_AnQUxj" target="_blank" rel="noopener">카카오톡 채널</a>
+          </div>
+        </div>
+      </section>
+    </div>
   </section>
 
   <!-- ===== 오늘의 시세 (상세) ===== -->
@@ -438,6 +527,37 @@ input { font: inherit; color: inherit; }
         <p class="notice-tag" id="noticeTag" hidden></p>
       </div>
     </section>
+
+    <section class="store-card" aria-labelledby="storeTitleDetail">
+      <!-- 매장 사진: 이 파일과 같은 폴더의 store.jpg 를 불러옵니다. 파일이 없으면 사진 칸이 표시되지 않습니다. -->
+      <div class="store-photo" hidden>
+        <img alt="딸부자통신 매장 전경">
+      </div>
+      <div class="store-body">
+        <h2 class="store-title" id="storeTitleDetail">딸부자통신 매장 안내</h2>
+        <dl class="store-list">
+          <div class="store-row">
+            <dt>전화</dt>
+            <dd><a class="store-phone" href="tel:010-9798-1009">010-9798-1009</a></dd>
+          </div>
+          <div class="store-row">
+            <dt>주소</dt>
+            <dd>
+              <span class="store-addr">강원특별자치도 원주시 흥양로 4 (태장동) 딸부자통신</span>
+              <a class="store-map" href="https://map.naver.com/p/search/강원특별자치도%20원주시%20흥양로%204%20딸부자통신" target="_blank" rel="noopener">지도 보기</a>
+            </dd>
+          </div>
+          <div class="store-row">
+            <dt>영업시간</dt>
+            <dd>09:30 ~ 19:30</dd>
+          </div>
+        </dl>
+        <div class="store-actions">
+          <a class="store-btn store-btn-call" href="tel:010-9798-1009">전화 문의</a>
+          <a class="store-btn store-btn-kakao" href="https://pf.kakao.com/_AnQUxj" target="_blank" rel="noopener">카카오톡 채널</a>
+        </div>
+      </div>
+    </section>
   </section>
 
   <!-- ===== 브랜드별 찾기 (모델 선택) ===== -->
@@ -462,8 +582,9 @@ input { font: inherit; color: inherit; }
 <div class="bottom-bar" id="bottomBar" hidden>
   <div class="bottom-inner">
     <button type="button" class="bb-more" id="btnChangeBottom">모델 변경</button>
+    <a class="bb-kakao" id="btnKakaoBottom" href="https://pf.kakao.com/_AnQUxj" target="_blank" rel="noopener">카톡 문의</a>
     <a class="bb-call" id="btnCall" href="tel:010-9798-1009">
-      <span class="bb-call-main">매입 문의하기</span>
+      <span class="bb-call-main">전화 문의</span>
       <span class="bb-call-sub" id="bbPhone">010-9798-1009</span>
     </a>
   </div>
@@ -1112,6 +1233,18 @@ input { font: inherit; color: inherit; }
     doSearch();
     $('searchInput').focus();
   });
+
+  /* ---------- 매장 사진: 같은 폴더에 store.jpg 파일이 있으면 자동으로 표시 ---------- */
+  (function loadStorePhoto() {
+    var imgs = document.querySelectorAll('.store-photo img');
+    for (var i = 0; i < imgs.length; i++) {
+      (function (img) {
+        img.addEventListener('load', function () { if (img.parentNode) img.parentNode.hidden = false; });
+        img.addEventListener('error', function () { if (img.parentNode) img.parentNode.hidden = true; });
+        img.src = 'store.jpg';
+      })(imgs[i]);
+    }
+  })();
 })();
 </script>
 </body>
